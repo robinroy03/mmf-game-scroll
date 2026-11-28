@@ -93,3 +93,7 @@ Everything is in `main.swift`. Run `./install.sh` after a change.
 - The `configFileChanged` message and the config keys are internal details of Mac Mouse
   Fix 3.1.0. A future Mac Mouse Fix update may change them and break this.
 - This project is not affiliated with Mac Mouse Fix. It contains no Mac Mouse Fix code.
+
+## License
+
+[MIT](LICENSE)
