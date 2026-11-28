@@ -25,7 +25,7 @@ Tested with a Logitech G402. It needs no Accessibility or other privacy permissi
 ## Install
 
 ```sh
-git clone <this repo>
+git clone https://github.com/robinroy03/mmf-game-scroll.git
 cd mmf-game-scroll
 ./install.sh
 ```
